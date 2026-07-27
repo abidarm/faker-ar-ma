@@ -58,12 +58,6 @@ composer install
 composer test
 ```
 
-## Publishing to Packagist
-
-1. Push this repository to GitHub
-2. Submit it at [packagist.org/packages/submit](https://packagist.org/packages/submit)
-3. Package name: `abidarm/faker-ar-ma`
-
 ## License
 
-MIT
+This package is licensed under the [MIT License](LICENSE).
