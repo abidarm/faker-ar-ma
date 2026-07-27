@@ -1,0 +1,45 @@
+{
+    "name": "abidarm/faker-ar-ma",
+    "description": "Moroccan Arabic (ar_MA) locale providers for FakerPHP, using Traditional Arabic.",
+    "type": "library",
+    "keywords": [
+        "faker",
+        "fakerphp",
+        "locale",
+        "ar_MA",
+        "morocco",
+        "arabic",
+        "fixtures"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "abidarm"
+        }
+    ],
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "fakerphp/faker": "^1.20"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Faker\\": "src/Faker/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Abidarm\\FakerArMa\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
